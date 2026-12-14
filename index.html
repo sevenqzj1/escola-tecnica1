@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Escola Técnica</title>
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-code" viewBox="0 0 28 28"><path d="M9 8 3 14l6 6M19 8l6 6-6 6M16 5l-4 18" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 28 28"><g fill="#fff"><rect x="4" y="15" width="5" height="9" rx="1"/><rect x="11.5" y="9" width="5" height="15" rx="1"/><rect x="19" y="3" width="5" height="21" rx="1"/></g></symbol>
+  <symbol id="i-net" viewBox="0 0 28 28"><g fill="none" stroke="#fff" stroke-width="2.2"><rect x="10" y="3" width="8" height="6" rx="1.5"/><rect x="2" y="19" width="8" height="6" rx="1.5"/><rect x="18" y="19" width="8" height="6" rx="1.5"/><path d="M14 9v5M6 19v-5h16v5"/></g></symbol>
+</svg>
+
+
+
+<header class="topbar">
+  <div class="container topbar-inner">
+
+    <a class="brand" href="#inicio">
+      <svg viewBox="0 0 32 32" width="34" height="34" aria-hidden="true"><path d="M16 5 1 12l15 7 15-7z" fill="#fff"/><path d="M7 16v6c0 2 4 4 9 4s9-2 9-4v-6l-9 4z" fill="#fff"/><path d="M29 13v8" stroke="#fff" stroke-width="2"/></svg>
+      <span><strong>Escola Técnica</strong><small>Cursos Técnicos Profissionais</small></span>
+    </a>
+    <nav aria-label="Principal">
+      <ul>
+        <li><a class="active" href="#inicio">Início</a></li>
+        <li><a href="#cursos">Cursos</a></li>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#grades">Grades</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+
+
+
+<main>
+
+  <section class="hero" id="inicio">
+    <img src="img/hero.jpg" alt="Estudantes sorrindo em frente à escola">
+    <div class="container">
+      <div class="hero-text">
+        <h1>Transforme seu futuro com a <span>educação profissional</span></h1>
+        <p>Cursos técnicos de qualidade, alinhados com o mercado de trabalho e com foco na sua carreira.</p>
+
+        <a  class="btn-cyan" href="#cursos">Conheça nossos cursos
+
+          <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="m9 5 7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+
+        </a>
+
+        
+      </div>
+    </div>
+  </section>
+
+  <section class="cursos" id="cursos">
+    <div class="container">
+      <h2 class="title center">Nossos Cursos Técnicos</h2>
+      <div class="cards">
+        <article class="card">
+          <div class="icon blue"><svg width="28" height="28"><use href="#i-code"/></svg></div>
+          <div><h3>Técnico em Desenvolvimento de Sistemas</h3><p>Aprenda a desenvolver sistemas, sites e aplicações, utilizando as principais tecnologias do mercado.</p></div>
+        </article>
+        <article class="card">
+          <div class="icon purple"><svg width="28" height="28"><use href="#i-chart"/></svg></div>
+          <div><h3>Técnico em Administração</h3><p>Desenvolva competências em gestão, processos, finanças e rotinas administrativas.</p></div>
+        </article>
+        <article class="card">
+          <div class="icon green"><svg width="28" height="28"><use href="#i-net"/></svg></div>
+          <div><h3>Técnico em Redes de Computadores</h3><p>Atue na instalação, configuração e manutenção de redes, garantindo segurança e conectividade.</p></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+
+
+  <section class="sobre" id="sobre">
+    <div class="container sobre-grid">
+      <div class="sobre-text">
+        <h2 class="title">Por que estudar na Escola Técnica?</h2>
+        <ul class="checks">
+          <li>Formação alinhada ao mercado.</li>
+          <li>Professores qualificados.</li>
+          <li>Laboratórios modernos.</li>
+          <li>Projetos práticos.</li>
+          <li>Certificação reconhecida.</li>
+        </ul>
+      </div>
+      <img src="img/predio.jpg" alt="Fachada da Escola Técnica">
+    </div>
+  </section>
+
+
+
+  <section class="grades" id="grades">
+    <div class="container">
+      <h2 class="title">Cursos Disponíveis</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Curso Técnico</th><th>Duração</th><th>Modalidade</th><th>Turno</th></tr></thead>
+          <tbody>
+            <tr><td><span class="icon mini blue"><svg width="14" height="14"><use href="#i-code"/></svg></span>Desenvolvimento de Sistemas</td><td>1.200 horas</td><td>Presencial / EAD</td><td>Manhã / Noite</td></tr>
+            <tr><td><span class="icon mini purple"><svg width="14" height="14"><use href="#i-chart"/></svg></span>Administração</td><td>1.000 horas</td><td>Presencial</td><td>Manhã / Tarde</td></tr>
+            <tr><td><span class="icon mini green"><svg width="14" height="14"><use href="#i-net"/></svg></span>Redes de Computadores</td><td>1.200 horas</td><td>Presencial</td><td>Tarde / Noite</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+
+
+  <section class="contato" id="contato">
+    <div class="container contato-grid">
+      <div class="contato-text">
+        <div>
+          <h2 class="title">Manifeste seu Interesse</h2>
+          <p>Preencha o formulário e receba mais informações sobre nossos cursos técnicos.</p>
+        </div>
+        <svg class="doc" viewBox="0 0 64 64" width="64" height="64" aria-hidden="true"><rect x="8" y="6" width="38" height="50" rx="4" fill="#fff" stroke="#8aa3c8" stroke-width="2.5"/><path d="M16 18h22M16 27h22M16 36h14" stroke="#8aa3c8" stroke-width="2.5" stroke-linecap="round"/><path d="m34 50 3-9 18-18 6 6-18 18z" fill="#c9d7ee" stroke="#8aa3c8" stroke-width="2.5" stroke-linejoin="round"/></svg>
+      </div>
+      <form action="#" method="post">
+        <div class="field"><input id="nome" name="nome" placeholder=" " required><label for="nome">Nome completo <b>*</b></label></div>
+        <div class="field"><input id="tel" name="telefone" type="tel" placeholder=" " required><label for="tel">Telefone <b>*</b></label></div>
+        <div class="field"><input id="email" name="email" type="email" placeholder=" " required><label for="email">E-mail <b>*</b></label></div>
+        <div class="field select"><label for="curso">Curso de interesse <b>*</b></label>
+          <select id="curso" name="curso" required><option value="">Selecione um curso</option><option>Desenvolvimento de Sistemas</option><option>Administração</option><option>Redes de Computadores</option></select>
+        </div>
+        <textarea name="mensagem" rows="3" placeholder="Mensagem (opcional)" aria-label="Mensagem (opcional)"></textarea>
+        <button class="btn-blue" type="submit">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/></svg>
+          Enviar Solicitação
+        </button>
+      </form>
+    </div>
+  </section>
+</main>
+
+
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <a class="brand" href="#inicio">
+      <svg viewBox="0 0 32 32" width="34" height="34" aria-hidden="true"><path d="M16 5 1 12l15 7 15-7z" fill="#fff"/><path d="M7 16v6c0 2 4 4 9 4s9-2 9-4v-6l-9 4z" fill="#fff"/><path d="M29 13v8" stroke="#fff" stroke-width="2"/></svg>
+      <span><strong>Escola Técnica</strong><small>Cursos Técnicos Profissionais</small></span>
+    </a>
+    <address>
+      <p class="f-item"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11 11 0 0 0 3.5.55 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.2.2 2.4.55 3.500a1 1 0 0 1-.25 1z" fill="#fff"/></svg><a href="tel:+551140028922">(11) 4002-8922</a></p>
+      <p class="f-item"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2" fill="none" stroke="#fff" stroke-width="2"/><path d="m3 7 9 6 9-6" fill="none" stroke="#fff" stroke-width="2"/></svg><a href="mailto:contato@escolatecnica.com.br">contato@escolatecnica.com.br</a></p>
+      <p class="f-item"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7z" fill="none" stroke="#fff" stroke-width="2"/><circle cx="12" cy="9" r="2.5" fill="#fff"/></svg><span>Rua das Tecnologias, 123<br>Centro – São Paulo/SP</span></p>
+    </address>
+    <div class="social">
+      <a href="#" aria-label="YouTube"><svg viewBox="0 0 24 24" width="22" height="22"><rect x="2" y="5" width="20" height="14" rx="4" fill="#fff"/><path d="m10 9 5 3-5 3z" fill="#0a1f47"/></svg></a>
+      <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" width="22" height="22"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="#fff" stroke-width="2.2"/><circle cx="12" cy="12" r="4" fill="none" stroke="#fff" stroke-width="2.2"/><circle cx="17.5" cy="6.5" r="1.3" fill="#fff"/></svg></a>
+      <a href="#" aria-label="LinkedIn"><b>in</b></a>
+    </div>
+  </div>
+  <p class="copy">© 2025 Escola Técnica. Todos os direitos reservados.</p>
+</footer>
+</body>
+</html>
